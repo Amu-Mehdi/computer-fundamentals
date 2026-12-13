@@ -11,7 +11,7 @@
 | Chapter | Status | Start Date | End Date | Quiz Result |
 |---|---|---|---|---|
 | 01 - Introduction to Computers | ✅ | 2026-12-13 | 2026-12-13 | 7/7 |
-| 02 - History and Generations | ⬜ | - | - | - |
+| 02 - History and Generations | ✅ | 2026-12-13 | 2026-12-13 | 8/8 |
 | 03 - Hardware | ⬜ | - | - | - |
 | 04 - Software | ⬜ | - | - | - |
 | 05 - Operating Systems | ⬜ | - | - | - |
@@ -33,5 +33,5 @@
 ## 📊 Statistics
 
 - **Total Chapters:** 19
-- **Completed:** 1
-- **Progress:** 5%
+- **Completed:** 2
+- **Progress:** 11%

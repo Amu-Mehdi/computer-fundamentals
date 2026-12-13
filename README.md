@@ -7,7 +7,7 @@ A step-by-step repository for learning computer fundamentals — from zero to pr
 | # | Chapter | Priority | Status |
 |---|---|---|---|
 | 01 | Introduction to Computers | 🔴 Essential | ✅ Done |
-| 02 | History and Generations of Computers | 🔴 Essential | ⬜ Not Started |
+| 02 | History and Generations of Computers | 🔴 Essential | ✅ Done |
 | 03 | Hardware | 🔴 Essential | ⬜ Not Started |
 | 04 | Software | 🔴 Essential | ⬜ Not Started |
 | 05 | Operating Systems | 🔴 Essential | ⬜ Not Started |

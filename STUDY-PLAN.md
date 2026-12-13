@@ -7,7 +7,7 @@ Complete all 19 chapters of Computer Fundamentals and get ready for programming.
 
 ### Week 1
 - [x] Chapter 01: Introduction to Computers
-- [ ] Chapter 02: History and Generations
+- [x] Chapter 02: History and Generations
 
 ### Week 2
 - [ ] Chapter 03: Hardware

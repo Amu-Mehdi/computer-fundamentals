@@ -24,3 +24,22 @@
 | سرور | سِرور | Server | A computer that provides services to others |
 | توکار | اِمبِدِد | Embedded System | A computer inside a device |
 | ابررایانه | سوپرکامپیوتر | Supercomputer | An extremely powerful computer |
+| چرتکه | آباکوس | Abacus | An ancient counting frame with beads |
+| ماشین حساب پاسکال | پاسکالین | Pascaline | Pascal's mechanical calculator (1642) |
+| ماشین تفاضلی | دیفرنس اِنجین | Difference Engine | Babbage's design to compute math tables |
+| ماشین تحلیلی | آنالیتیکال اِنجین | Analytical Engine | Babbage's programmable machine design |
+| برنامه‌نویس | پروگرَمر | Programmer | A person who writes instructions for a machine |
+| برنامه‌ی ذخیره‌شده | استورد پروگرام | Stored Program | Instructions and data both live in memory |
+| ماشین تورینگ | تورینگ ماشین | Turing Machine | A theoretical model of computation |
+| تورینگ کامل | تورینگ کامپلیت | Turing Complete | A language that can express any algorithm |
+| قانون مور | مورز لا | Moore's Law | Transistor count roughly doubles every two years |
+| لامپ خلأ | وکیوم تیوب | Vacuum Tube | Early electronic switch in a glass bulb |
+| ترانزیستور | ترانزیستور | Transistor | A tiny, efficient electronic switch |
+| مدار مجتمع | اینتگریتد سیرکیت | Integrated Circuit (IC) | Many components on one silicon chip |
+| ریزپردازنده | مایکروپروسسور | Microprocessor | The whole CPU on a single chip |
+| کامپایلر | کامپایلر | Compiler | Translates high-level code to machine code |
+| زبان ماشین | ماشین لنگویج | Machine Language | Binary instructions (0 and 1) |
+| زبان اسمبلی | اَسِمبلی | Assembly | Low-level language close to machine code |
+| آرپانت | آرپانت | ARPANET | Early network that led to the Internet (1969) |
+| وب | ورلد واید وب | World Wide Web | Linked pages running on the Internet |
+| کامپیوتر شخصی | پرسنال کامپیوتر | Personal Computer (PC) | A computer for individual use |
