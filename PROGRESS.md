@@ -1,0 +1,37 @@
+# 📈 Study Progress
+
+## Legend
+- ⬜ Not Started
+- 🟡 In Progress
+- ✅ Completed
+- ⭐ Mastered
+
+## Status Table
+
+| Chapter | Status | Start Date | End Date | Quiz Result |
+|---|---|---|---|---|
+| 01 - Introduction to Computers | ✅ | 2026-12-13 | 2026-12-13 | 7/7 |
+| 02 - History and Generations | ⬜ | - | - | - |
+| 03 - Hardware | ⬜ | - | - | - |
+| 04 - Software | ⬜ | - | - | - |
+| 05 - Operating Systems | ⬜ | - | - | - |
+| 06 - Computer Architecture | ⬜ | - | - | - |
+| 07 - CPU | ⬜ | - | - | - |
+| 08 - Memory and Storage | ⬜ | - | - | - |
+| 09 - Number Systems | ⬜ | - | - | - |
+| 10 - Data and Information | ⬜ | - | - | - |
+| 11 - Digital Logic | ⬜ | - | - | - |
+| 12 - File Systems | ⬜ | - | - | - |
+| 13 - Command Line | ⬜ | - | - | - |
+| 14 - Computer Networks | ⬜ | - | - | - |
+| 15 - Internet | ⬜ | - | - | - |
+| 16 - Computer Security | ⬜ | - | - | - |
+| 17 - Troubleshooting | ⬜ | - | - | - |
+| 18 - Bridge to Programming | ⬜ | - | - | - |
+| 19 - Virtualization and Cloud | ⬜ | - | - | - |
+
+## 📊 Statistics
+
+- **Total Chapters:** 19
+- **Completed:** 1
+- **Progress:** 5%
