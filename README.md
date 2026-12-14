@@ -8,8 +8,8 @@ A step-by-step repository for learning computer fundamentals — from zero to pr
 |---|---|---|---|
 | 01 | Introduction to Computers | 🔴 Essential | ✅ Done |
 | 02 | History and Generations of Computers | 🔴 Essential | ✅ Done |
-| 03 | Hardware | 🔴 Essential | ⬜ Not Started |
-| 04 | Software | 🔴 Essential | ⬜ Not Started |
+| 03 | Hardware | 🔴 Essential | ✅ Done |
+| 04 | Software | 🔴 Essential | ✅ Done |
 | 05 | Operating Systems | 🔴 Essential | ⬜ Not Started |
 | 06 | Computer Architecture | 🟠 Important | ⬜ Not Started |
 | 07 | CPU | 🟠 Important | ⬜ Not Started |
@@ -32,14 +32,15 @@ To gain a complete understanding of computer fundamentals and get ready for prog
 
 ## 📂 Project Structure
 
+
 ```
 computer-fundamentals/
-├── README.md                          ← This file
-├── PROGRESS.md                        ← Progress tracking
-├── STUDY-PLAN.md                      ← Study plan
-├── GLOSSARY.md                        ← Persian-English glossary
-├── assets/                            ← Images and diagrams
-│   └── README.md
+├── README.md ← This file
+├── PROGRESS.md ← Progress tracking
+├── STUDY-PLAN.md ← Study plan
+├── GLOSSARY.md ← Persian-English glossary
+├── assets/ ← Images and diagrams
+│ └── README.md
 │
 ├── 01-introduction-to-computers/
 ├── 02-history-and-generations/

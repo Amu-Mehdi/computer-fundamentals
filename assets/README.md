@@ -54,10 +54,39 @@ From the repository root README, use:
 | `ch02-moore-law.svg` | Transistor count growth chart |
 
 ### Chapter 03 — Hardware
-_To be added._
+_All diagrams are written as Mermaid in `notes.md` and render directly on GitHub. Export to `assets/` only if needed for slides or PDFs._
+
+| File | Description |
+|---|---|
+| `ch03-hardware-overview.svg` | Input → CPU ↔ RAM ↔ Storage → Output cycle |
+| `ch03-input-output-flow.svg` | User ↔ computer input/output flow |
+| `ch03-motherboard-components.svg` | Motherboard parts (socket, RAM slots, PCIe, chipset, etc.) |
+| `ch03-psu-power-flow.svg` | City power → PSU → motherboard, GPU, disks |
+| `ch03-boot-sequence.svg` | Power button → BIOS/UEFI → POST → OS → login |
+| `ch03-cooling-chain.svg` | CPU → thermal paste → heatsink → fan → outside air |
+| `ch03-assembly-steps.svg` | Eight assembly steps in order |
+| `ch03-run-program-sequence.svg` | Sequence diagram: click Run → output on monitor |
 
 ### Chapter 04 — Software
-_To be added._
+_All diagrams are written as Mermaid in `notes.md` and render directly on GitHub. Export to `assets/` only if needed for slides or PDFs._
+
+| File | Description |
+|---|---|
+| `ch04-software-vs-hardware.svg` | Flow: user → software → hardware → result → back to user |
+| `ch04-system-vs-application.svg` | Layered stack: user → application → system software → drivers → hardware |
+| `ch04-firmware-vs-driver.svg` | Firmware inside the part vs driver inside the OS |
+| `ch04-boot-sequence.svg` | Power button → firmware → hardware check → boot device → OS → drivers → apps |
+| `ch04-driver-translation.svg` | OS ("print!") → driver (translator) → printer ("ok!") |
+| `ch04-utility-tools.svg` | Utility toolbox: antivirus, compressor, backup, disk cleaner, task manager |
+| `ch04-install-update-uninstall.svg` | Download → install → use → update loop / uninstall |
+| `ch04-license-decision-tree.svg` | Source open? → open source / paid? → commercial / free / trial |
+| `ch04-open-source-families.svg` | Open source split: permissive (MIT, Apache, BSD) vs copyleft (GPL) |
+| `ch04-web-app-sequence.svg` | Sequence: user → browser → server → database → back to user |
+| `ch04-versioning-parts.svg` | Version 2.5.3 broken into major . minor . patch |
+| `ch04-compiler-vs-interpreter.svg` | Source code → compiler (before run) / interpreter (while running) → execute |
+| `ch04-sdlc-cycle.svg` | Requirements → design → implementation → testing → release → maintenance → loop |
+| `ch04-copyright-flow.svg` | Creator → copyright holder → license → user |
+| `ch04-day-in-the-life.svg` | Power on → firmware → OS → drivers → editor → code → license check → release 1.0.0 → maintain |
 
 ## Mermaid Diagrams
 

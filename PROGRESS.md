@@ -12,8 +12,8 @@
 |---|---|---|---|---|
 | 01 - Introduction to Computers | ✅ | 2026-12-13 | 2026-12-13 | 7/7 |
 | 02 - History and Generations | ✅ | 2026-12-13 | 2026-12-13 | 8/8 |
-| 03 - Hardware | ⬜ | - | - | - |
-| 04 - Software | ⬜ | - | - | - |
+| 03 - Hardware | ✅ | 2026-12-13 | 2026-12-14 | 8/8 |
+| 04 - Software | ✅ | 2026-12-14 | 2026-12-14 | 8/8 |
 | 05 - Operating Systems | ⬜ | - | - | - |
 | 06 - Computer Architecture | ⬜ | - | - | - |
 | 07 - CPU | ⬜ | - | - | - |
@@ -33,5 +33,5 @@
 ## 📊 Statistics
 
 - **Total Chapters:** 19
-- **Completed:** 2
-- **Progress:** 11%
+- **Completed:** 4
+- **Progress:** 21%
