@@ -10,7 +10,7 @@ A step-by-step repository for learning computer fundamentals — from zero to pr
 | 02 | History and Generations of Computers | 🔴 Essential | ✅ Done |
 | 03 | Hardware | 🔴 Essential | ✅ Done |
 | 04 | Software | 🔴 Essential | ✅ Done |
-| 05 | Operating Systems | 🔴 Essential | ⬜ Not Started |
+| 05 | Operating Systems | 🔴 Essential | ✅ Done |
 | 06 | Computer Architecture | 🟠 Important | ⬜ Not Started |
 | 07 | CPU | 🟠 Important | ⬜ Not Started |
 | 08 | Memory and Storage | 🔴 Essential | ⬜ Not Started |
@@ -74,3 +74,11 @@ computer-fundamentals/
 ## 🚀 Get Started
 
 Start with [Chapter 01 - Introduction to Computers](01-introduction-to-computers/README.md).
+
+## ✅ Completed Chapters
+
+- [01 — Introduction to Computers](01-introduction-to-computers/README.md)
+- [02 — History and Generations](02-history-and-generations/README.md)
+- [03 — Hardware](03-hardware/README.md)
+- [04 — Software](04-software/README.md)
+- [05 — Operating Systems](05-operating-systems/README.md)

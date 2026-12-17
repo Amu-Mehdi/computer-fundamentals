@@ -101,3 +101,28 @@
 | چرخه‌ی عمر توسعه‌ی نرم‌افزار | اِس‌دی‌ال‌سی | SDLC (Software Development Life Cycle) | The path from idea to maintenance |
 | روش چابک | اَجایِل | Agile | Iterative short-cycle development method |
 | حق تکثیر | کاپی‌رایت | Copyright | The legal right of the creator over their work |
+| هسته | کِرنِل | Kernel | The core of the operating system with full hardware access |
+| فضای کاربر | یوزر اِسپِیس | User Space | The restricted area where normal programs run |
+| فراخوان سیستمی | سیستِم کال | System Call | A program's request to the kernel for a privileged operation |
+| پردازه | پروسِس | Process | A running program with its own memory |
+| نخ | ثِرِد | Thread | An execution path inside a process |
+| حافظه‌ی مجازی | ویرچوال مِمُری | Virtual Memory | Using disk space as extra memory when RAM is low |
+| نشت حافظه | مِمُری لیک | Memory Leak | A program taking memory and never releasing it |
+| رابط گرافیکی | جی‌یو‌آی | GUI (Graphical User Interface) | Windows, icons, and mouse |
+| خط فرمان | سی‌اِل‌آی | CLI (Command Line Interface) | Typing commands as text |
+| بوت | بوت | Boot | The sequence from power-on to a ready system |
+| بارکننده | بوت‌لودِر | Bootloader | The program that loads the kernel from disk into memory |
+| زمان‌بندی | اِسکِجولینگ | Scheduling | Deciding which thread gets the CPU next |
+| توزیع | دیستریبیوشِن | Distribution | The Linux kernel plus tools and a package manager |
+| همگام‌سازی | سینکرونایزیشِن | Synchronization | Coordinating threads that share data |
+| شرایط رقابتی | رِیس کُندیشِن | Race Condition | The result depends on the order threads run |
+| قفل | لاک | Lock | A mechanism that lets only one thread use a shared resource |
+| بن‌بست | دِدلاک | Deadlock | Threads waiting on each other in a circle forever |
+| چندکاربره | مالتی‌یوزر | Multi-user | A system that supports several user accounts |
+| مدیر سیستم | اَدمینیستریتِر | Administrator | The user with almost all permissions (Windows) |
+| روت | روت | root | The user with almost all permissions (Linux) |
+| خواندن | رید | Read (r) | Permission to read a file |
+| نوشتن | رایت | Write (w) | Permission to change a file |
+| اجرا | اِگزِکیوت | Execute (x) | Permission to run a file |
+| بی‌درنگ | ریل‌تایم اُاِس | Real-Time OS | An OS where the answer must arrive within a deadline |
+| توزیع‌شده | دیستریبیوتِد اُاِس | Distributed OS | Several computers managed as one system |

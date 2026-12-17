@@ -88,6 +88,30 @@ _All diagrams are written as Mermaid in `notes.md` and render directly on GitHub
 | `ch04-copyright-flow.svg` | Creator → copyright holder → license → user |
 | `ch04-day-in-the-life.svg` | Power on → firmware → OS → drivers → editor → code → license check → release 1.0.0 → maintain |
 
+### Chapter 05 — Operating Systems
+_All diagrams are written as Mermaid in `notes.md` and render directly on GitHub. Export to `assets/` only if needed for slides or PDFs._
+
+| File | Description |
+|---|---|
+| `ch05-os-layers.svg` | User → programs → OS → hardware stack |
+| `ch05-os-manager.svg` | Manager building: process, memory, file, device, security, UI |
+| `ch05-os-families.svg` | Linux kernel → Android / distros; Darwin → macOS / iOS; NT → Windows |
+| `ch05-kernel-vs-user-space.svg` | Sequence: app (user space) → kernel → disk → back to app |
+| `ch05-process-vs-thread.svg` | Process with shared memory and threads vs another process with separate memory |
+| `ch05-process-thread-table.svg` | Comparison table: memory, creation cost, failure impact |
+| `ch05-memory-management.svg` | Two processes → main memory ↔ disk (virtual memory) |
+| `ch05-file-management.svg` | Project folder → code folder, images folder → main file |
+| `ch05-device-management.svg` | Program → OS → printer driver → printer |
+| `ch05-gui-vs-cli.svg` | Same goal (make a folder) via GUI path vs CLI command |
+| `ch05-boot-process.svg` | Power button → firmware → POST → boot disk → bootloader → kernel → services → login |
+| `ch05-scheduling-states.svg` | State diagram: new → ready → running → waiting → finished |
+| `ch05-scheduling-methods.svg` | FIFO, Round-Robin, Priority scheduling |
+| `ch05-linux-distros.svg` | Decision tree: programming → Ubuntu; Windows-like → Mint; stay on Windows → VM/WSL |
+| `ch05-deadlock.svg` | Two threads each holding one lock and waiting for the other |
+| `ch05-multiuser-permissions.svg` | Administrator vs normal user access to system settings and home folder |
+| `ch05-realtime-vs-distributed.svg` | Real-time OS (hard/soft) vs distributed OS (many computers, one view) |
+| `ch05-double-click-sequence.svg` | Sequence: double-click → OS → disk → memory → scheduler → window opens |
+
 ## Mermaid Diagrams
 
 Most diagrams in this repository are written directly in Markdown using **Mermaid**. These do not need to be exported to `assets/` unless:
