@@ -140,6 +140,26 @@ _All diagrams are written as Mermaid in `notes.md` and render directly on GitHub
 | `ch06-click-to-window.svg` | Full flow: click → interrupt → load → fetch → execute → window appears |
 | `ch06-summary-card.svg` | Visual summary card of all key concepts |
 
+### Chapter 07 — CPU
+_All diagrams are written as Mermaid in `notes.md` and render directly on GitHub. Export to `assets/` only if needed for slides or PDFs._
+
+| File | Description |
+|---|---|
+| `ch07-fetch-decode-execute.svg` | The fetch → decode → execute → store cycle |
+| `ch07-cpu-three-team.svg` | Control Unit, ALU, and Registers inside the CPU |
+| `ch07-clock-ticks.svg` | Clock ticks driving work steps |
+| `ch07-clock-power-factors.svg` | Power per core = ticks per second × work per tick |
+| `ch07-core-thread.svg` | 4 cores, 8 threads mapping |
+| `ch07-cache-hierarchy.svg` | Registers → L1 → L2 → L3 → RAM → Disk |
+| `ch07-cache-lookup-flow.svg` | Decision flow: L1? → L2? → L3? → RAM |
+| `ch07-cpu-vs-gpu.svg` | CPU strong cores vs GPU many small cores |
+| `ch07-cpu-name-decoder.svg` | Brand → tier → generation → model → suffix |
+| `ch07-hyperthreading-gantt.svg` | One core with two threads timeline |
+| `ch07-chip-manufacturing.svg` | Sand → silicon → wafer → lithography → cut → test → package |
+| `ch07-thermal-throttling-loop.svg` | Heavy load → heat → throttle → cool → repeat |
+| `ch07-double-click-flow.svg` | Double-click → load to RAM → threads → cache → CU → ALU → registers → memory |
+| `ch07-memory-example-table.svg` | Example memory layout for 5 + 3 |
+
 ## Mermaid Diagrams
 
 Most diagrams in this repository are written directly in Markdown using **Mermaid**. These do not need to be exported to `assets/` unless:

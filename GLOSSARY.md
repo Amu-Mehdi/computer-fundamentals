@@ -10,7 +10,7 @@
 | خروجی | آوت‌پوت | Output | What the computer delivers |
 | ذخیره‌سازی | استورج | Storage | Keeping information |
 | سخت‌افزار | هاردوِر | Hardware | Physical components you can touch |
-| نرم‌افزار | سافت‌وِر | Software | A set of instructions (plus needed data) that tells hardware what to do |
+| نرم‌افزار | سافت‌وِر | Software | A set of instructions that tells hardware what to do |
 | کاربر | یوزر | User | The person using the system |
 | سیستم‌عامل | آپِرِیتینگ سیستم | Operating System | System software that manages hardware and hosts applications |
 | دستور | اینستراکشن | Instruction | A single small command |
@@ -159,3 +159,29 @@
 | اشاره‌گر | پوینتِر | Pointer | A variable that stores a memory address |
 | کانتینر | کانتینِر | Container | A ready-to-run package of a program and its dependencies |
 | رویدادمحور | ایوِنت درایوِن | Event-driven | "When X happens, run this code" style |
+| چرخه‌ی واکشی-رمزگشایی-اجرا | فچ-دی‌کد-اکسکیوت | Fetch-Decode-Execute Cycle | The three repeating steps of the processor |
+| واکشی | فچ | Fetch | Bringing the next instruction from memory |
+| رمزگشایی | دی‌کد | Decode | Understanding what the instruction wants |
+| اجرا | اکسکیوت | Execute | Carrying out the instruction |
+| شمارنده‌ی برنامه | پروگرام کانتر | Program Counter (PC) | Holds the address of the next instruction |
+| ثبات دستور | اینستراکشن رجیستر | Instruction Register (IR) | Holds the current instruction being decoded |
+| ثبات عمومی | جنرال رجیستر | General-Purpose Register | Holds numbers at hand |
+| ثبات وضعیت | استیتس رجیستر | Status Register (Flags) | Holds condition bits like zero or negative |
+| سرعت کلاک | کلاک اسپید | Clock Speed | Number of ticks per second (GHz) |
+| گیگاهرتز | گیگاهرتز | GHz (Gigahertz) | One billion cycles per second |
+| چرخه‌ی کلاک | کلاک سایکل | Clock Cycle | One tick of the internal metronome |
+| هسته | کور | Core | A real execution unit |
+| نخ | ثِرِد | Thread | A stream of instructions |
+| پردازنده‌ی منطقی | لاجیکال پروسِسور | Logical Processor | What the OS sees per thread |
+| حافظه‌ی نهان | کَش | Cache | Small, fast memory between CPU and RAM |
+| ال‌وان | ال‌وان | L1 Cache | Fastest, smallest cache per core |
+| ال‌تو | ال‌تو | L2 Cache | Fast, medium cache |
+| ال‌تری | ال‌تری | L3 Cache | Larger, usually shared cache |
+| برخورد کش | کَش هیت | Cache Hit | Data found in cache |
+| خطای کش | کَش میس | Cache Miss | Data not found in cache |
+| نخ دوگانه | هایپرتردینگ | Hyper-Threading | One physical core showing as two logical processors |
+| چندنخی هم‌زمان | اس‌ام‌تی | SMT (Simultaneous Multithreading) | AMD's name for Hyper-Threading |
+| نانومتر | نانومِتر | Nanometer (nm) | One billionth of a meter |
+| اورکلاک | اورکلاک | Overclock | Running the CPU faster than spec |
+| ترمز حرارتی | ترمال تراتلینگ | Thermal Throttling | Slowing down to avoid overheating |
+| بنچمارک | بنچمارک | Benchmark | A test to compare performance |

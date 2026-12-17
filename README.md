@@ -11,8 +11,8 @@ A step-by-step repository for learning computer fundamentals — from zero to pr
 | 03 | Hardware | 🔴 Essential | ✅ Done |
 | 04 | Software | 🔴 Essential | ✅ Done |
 | 05 | Operating Systems | 🔴 Essential | ✅ Done |
-| 06 | Computer Architecture | 🟠 Important | 🟡 In Progress |
-| 07 | CPU | 🟠 Important | ⬜ Not Started |
+| 06 | Computer Architecture | 🟠 Important | ✅ Done |
+| 07 | CPU | 🟠 Important | ✅ Done |
 | 08 | Memory and Storage | 🔴 Essential | ⬜ Not Started |
 | 09 | Number Systems | 🟠 Important | ⬜ Not Started |
 | 10 | Data and Information | 🔴 Essential | ⬜ Not Started |
@@ -48,6 +48,11 @@ computer-fundamentals/
 ├── 05-operating-systems/
 ├── 06-computer-architecture/
 ├── 07-cpu/
+│   ├── README.md
+│   ├── notes.md
+│   ├── exercises.md
+│   ├── quiz.md
+│   └── exercises.md
 ├── 08-memory-and-storage/
 ├── 09-number-systems/
 ├── 10-data-and-information/
@@ -81,7 +86,13 @@ Start with [Chapter 01 - Introduction to Computers](01-introduction-to-computers
 - [03 — Hardware](03-hardware/README.md)
 - [04 — Software](04-software/README.md)
 - [05 — Operating Systems](05-operating-systems/README.md)
+- [06 — Computer Architecture](06-computer-architecture/README.md)
+- [07 — CPU](07-cpu/README.md)
 
 ## 🟡 In Progress
 
-- [06 — Computer Architecture](06-computer-architecture/README.md)
+- None currently
+
+## 🔜 Next Up
+
+- [08 — Memory and Storage](08-memory-and-storage/README.md)

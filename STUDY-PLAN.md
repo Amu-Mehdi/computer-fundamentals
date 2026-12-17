@@ -15,10 +15,10 @@ Complete all 19 chapters of Computer Fundamentals and get ready for programming.
 
 ### Week 3
 - [x] Chapter 05: Operating Systems
-- [ ] Chapter 06: Computer Architecture
+- [x] Chapter 06: Computer Architecture
 
 ### Week 4
-- [ ] Chapter 07: CPU
+- [x] Chapter 07: CPU
 - [ ] Chapter 08: Memory and Storage
 
 ### Week 5
@@ -52,5 +52,5 @@ Complete all 19 chapters of Computer Fundamentals and get ready for programming.
 4. If you get stuck, go back to the previous chapter
 
 ## 📌 Current Focus
-- **Chapter 06: Computer Architecture** (in progress)
-- Next up: Chapter 07 (CPU)
+- **Chapter 08: Memory and Storage** (next up)
+- Just completed: Chapter 07 (CPU) on 2026-12-17
