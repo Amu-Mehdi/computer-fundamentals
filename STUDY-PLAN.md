@@ -50,3 +50,7 @@ Complete all 19 chapters of Computer Fundamentals and get ready for programming.
 2. Take the exercises seriously
 3. Write notes
 4. If you get stuck, go back to the previous chapter
+
+## 📌 Current Focus
+- **Chapter 06: Computer Architecture** (in progress)
+- Next up: Chapter 07 (CPU)

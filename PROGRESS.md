@@ -14,8 +14,8 @@
 | 02 - History and Generations | ✅ | 2026-12-13 | 2026-12-13 | 8/8 |
 | 03 - Hardware | ✅ | 2026-12-13 | 2026-12-14 | 8/8 |
 | 04 - Software | ✅ | 2026-12-14 | 2026-12-14 | 8/8 |
-| 05 - Operating Systems | ✅ | 2026-12-17 | 2026-12-17 | __/12 |
-| 06 - Computer Architecture | ⬜ | - | - | - |
+| 05 - Operating Systems | ✅ | 2026-12-17 | 2026-12-17 | - |
+| 06 - Computer Architecture | ✅ | 2026-12-17 | 2026-12-17 | - |
 | 07 - CPU | ⬜ | - | - | - |
 | 08 - Memory and Storage | ⬜ | - | - | - |
 | 09 - Number Systems | ⬜ | - | - | - |
@@ -34,4 +34,10 @@
 
 - **Total Chapters:** 19
 - **Completed:** 5
+- **In Progress:** 1
 - **Progress:** 26%
+
+## 📝 Notes
+
+- Chapter 05 quiz result needs correction (currently shows date instead of score)
+- Chapter 06 started on 2026-12-17

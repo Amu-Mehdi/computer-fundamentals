@@ -112,6 +112,34 @@ _All diagrams are written as Mermaid in `notes.md` and render directly on GitHub
 | `ch05-realtime-vs-distributed.svg` | Real-time OS (hard/soft) vs distributed OS (many computers, one view) |
 | `ch05-double-click-sequence.svg` | Sequence: double-click → OS → disk → memory → scheduler → window opens |
 
+### Chapter 06 — Computer Architecture
+_All diagrams are written as Mermaid in `notes.md` and render directly on GitHub. Export to `assets/` only if needed for slides or PDFs._
+
+| File | Description |
+|---|---|
+| `ch06-von-neumann-model.svg` | Shared memory holding both instructions and data |
+| `ch06-fetch-decode-execute.svg` | The fetch → decode → execute cycle |
+| `ch06-cpu-components.svg` | CPU with control unit, ALU, and registers |
+| `ch06-system-components.svg` | Input → memory ↔ CPU → output overview |
+| `ch06-three-buses.svg` | Data, address, and control buses side by side |
+| `ch06-memory-read-sequence.svg` | Sequence: address → control "read" → data comes back |
+| `ch06-isa-flow.svg` | Source code → compiler/interpreter → machine instructions → CPU |
+| `ch06-load-add-store.svg` | `c = a + b` broken into LOAD, LOAD, ADD, STORE |
+| `ch06-32-vs-64-bit.svg` | Address space and memory ceiling comparison |
+| `ch06-32-vs-64-bit-tree.svg` | 32-bit vs 64-bit program compatibility tree |
+| `ch06-x86-vs-arm.svg` | x86 vs ARM comparison table |
+| `ch06-arm-advantages.svg` | Low power → longer battery → less heat → fanless |
+| `ch06-harvard-model.svg` | Separate instruction and data memories and paths |
+| `ch06-von-neumann-vs-harvard.svg` | Side-by-side comparison of the two models |
+| `ch06-risc-vs-cisc.svg` | One CISC instruction vs several RISC instructions for the same job |
+| `ch06-pipeline-table.svg` | Pipeline timing table for three instructions across five steps |
+| `ch06-multicore.svg` | One big task split across four cores |
+| `ch06-interrupt-sequence.svg` | Keyboard interrupt → CPU saves state → handler → resume |
+| `ch06-polling-vs-interrupt.svg` | Polling loop vs interrupt-driven waiting |
+| `ch06-specialized-chips.svg` | Decision tree: CPU, GPU, TPU, FPGA |
+| `ch06-click-to-window.svg` | Full flow: click → interrupt → load → fetch → execute → window appears |
+| `ch06-summary-card.svg` | Visual summary card of all key concepts |
+
 ## Mermaid Diagrams
 
 Most diagrams in this repository are written directly in Markdown using **Mermaid**. These do not need to be exported to `assets/` unless:

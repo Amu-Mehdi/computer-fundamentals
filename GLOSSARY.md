@@ -126,3 +126,36 @@
 | اجرا | اِگزِکیوت | Execute (x) | Permission to run a file |
 | بی‌درنگ | ریل‌تایم اُاِس | Real-Time OS | An OS where the answer must arrive within a deadline |
 | توزیع‌شده | دیستریبیوتِد اُاِس | Distributed OS | Several computers managed as one system |
+| معماری کامپیوتر | کامپیوتر آرکیتکچر | Computer Architecture | The high-level map of computer parts and how they talk to each other |
+| مدل فون‌نویمان | فون‌نویمان | Von Neumann Architecture | Instructions and data share one memory |
+| معماری هاروارد | هاروارد | Harvard Architecture | Instructions and data live in separate memories |
+| گلوگاه فون‌نویمان | فون‌نویمان باتلنک | Von Neumann Bottleneck | The shared path slows the processor down |
+| گذرگاه | باس | Bus | A set of communication lines between components |
+| گذرگاه داده | دیتا باس | Data Bus | Carries the actual information (what?) |
+| گذرگاه آدرس | آدرس باس | Address Bus | Carries the memory or device address (where?) |
+| گذرگاه کنترل | کنترل باس | Control Bus | Carries commands like read/write (what to do?) |
+| مجموعه دستورات | اینستراکشن سِت | ISA (Instruction Set Architecture) | The list of instructions a processor understands |
+| واحد کنترل | کنترل یونیت | Control Unit | The conductor of the processor |
+| واحد محاسبه و منطق | اِی‌اِل‌یو | ALU (Arithmetic Logic Unit) | The calculator part of the processor |
+| ثبات | رِجیستِر | Register | A tiny, very fast storage inside the processor |
+| بیت | بیت | Bit | A single 0 or 1 |
+| ۳۲ بیتی | ثِرتی تو بیت | 32-bit | A processor with 32-bit registers and addresses |
+| ۶۴ بیتی | سیکستی فور بیت | 64-bit | A processor with 64-bit registers and addresses |
+| ایکس۸۶ | ایکس اِیتی‌سیکس | x86 | The classic desktop and server architecture family |
+| آرم | آرم | ARM | The low-power architecture family for mobile |
+| ریسک | ریسک | RISC (Reduced Instruction Set Computer) | Simple, same-size instructions |
+| سیسک | سیسک | CISC (Complex Instruction Set Computer) | Complex instructions that do several jobs at once |
+| خط لوله | پایپ‌لاین | Pipeline | Overlapping the stages of several instructions |
+| چندهسته‌ای | مولتی‌کور | Multi-core | Several independent execution units in one processor |
+| هسته | کور | Core | One independent execution unit inside a processor |
+| وقفه | اینتِراپت | Interrupt | A device signals the processor that it needs attention |
+| سرکشی | پولینگ | Polling | The processor keeps asking "anything new?" |
+| ورودی/خروجی | اینپوت/اوت‌پوت | Input/Output (I/O) | Data traffic with external devices |
+| جی‌پی‌یو | جی‌پی‌یو | GPU | A chip specialized for massive parallel computation |
+| تی‌پی‌یو | تی‌پی‌یو | TPU | Google's chip specialized for machine learning |
+| اف‌پی‌جی‌ای | اِف‌پی‌جی‌اِی | FPGA | A chip whose hardware circuit can be reprogrammed |
+| کامپایلر | کامپایلر | Compiler | Translates the whole code before running it |
+| مفسر | اینتِرپِرِتِر | Interpreter | Translates code while running it |
+| اشاره‌گر | پوینتِر | Pointer | A variable that stores a memory address |
+| کانتینر | کانتینِر | Container | A ready-to-run package of a program and its dependencies |
+| رویدادمحور | ایوِنت درایوِن | Event-driven | "When X happens, run this code" style |

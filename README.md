@@ -11,7 +11,7 @@ A step-by-step repository for learning computer fundamentals — from zero to pr
 | 03 | Hardware | 🔴 Essential | ✅ Done |
 | 04 | Software | 🔴 Essential | ✅ Done |
 | 05 | Operating Systems | 🔴 Essential | ✅ Done |
-| 06 | Computer Architecture | 🟠 Important | ⬜ Not Started |
+| 06 | Computer Architecture | 🟠 Important | 🟡 In Progress |
 | 07 | CPU | 🟠 Important | ⬜ Not Started |
 | 08 | Memory and Storage | 🔴 Essential | ⬜ Not Started |
 | 09 | Number Systems | 🟠 Important | ⬜ Not Started |
@@ -31,7 +31,6 @@ A step-by-step repository for learning computer fundamentals — from zero to pr
 To gain a complete understanding of computer fundamentals and get ready for programming.
 
 ## 📂 Project Structure
-
 
 ```
 computer-fundamentals/
@@ -82,3 +81,7 @@ Start with [Chapter 01 - Introduction to Computers](01-introduction-to-computers
 - [03 — Hardware](03-hardware/README.md)
 - [04 — Software](04-software/README.md)
 - [05 — Operating Systems](05-operating-systems/README.md)
+
+## 🟡 In Progress
+
+- [06 — Computer Architecture](06-computer-architecture/README.md)
